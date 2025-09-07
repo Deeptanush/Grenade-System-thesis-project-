@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3519d029b49c2c04aa2e0a206b7ec686
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - explosionEffect: {fileID: 4251937102939578467, guid: 579f1029cf6f99d4db405146f4215e7f,
+      type: 3}
+  - throwSound: {instanceID: 0}
+  - explosionSound: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
